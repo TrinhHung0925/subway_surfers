@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm search:*)",
+      "Bash(npm info:*)",
+      "WebSearch",
+      "Bash(claude mcp:*)",
+      "Read(//Users/hungtv/**)",
+      "Bash(flutter --version 2>&1)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter run:*)"
+    ]
+  }
+}
